@@ -5,8 +5,8 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { useUIStore } from "@/lib/store";
 
-const MIN_SHOW_MS = 1400;
-const FORCE_HIDE_MS = 9000;
+const MIN_SHOW_MS = 600;
+const FORCE_HIDE_MS = 5000;
 
 function RocketGlyph() {
   return (

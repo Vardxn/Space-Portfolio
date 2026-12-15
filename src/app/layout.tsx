@@ -129,8 +129,8 @@ const jsonLd = {
       email: `mailto:${PROFILE.email}`,
       address: {
         "@type": "PostalAddress",
-        addressLocality: "Bangalore",
-        addressRegion: "Karnataka",
+        addressLocality: "New Delhi",
+        addressRegion: "Delhi",
         addressCountry: "IN",
       },
       alumniOf: [
@@ -144,7 +144,7 @@ const jsonLd = {
         name: PROFILE.role,
         occupationLocation: {
           "@type": "City",
-          name: "Bangalore, India",
+          name: "New Delhi, India",
         },
         skills: SKILLS.map((s) => s.items).join(" · "),
       },

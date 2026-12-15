@@ -13,7 +13,7 @@ export const PROFILE = {
     "optimize database and API performance.",
     "automate infrastructure with CI/CD.",
   ],
-  bio: "I am a Software Engineer studying Information Technology at NIT Srinagar, specializing in Backend, Cloud, and AI. I build scalable REST APIs, secure cloud-native systems, and production-ready AI agents using Python, TypeScript, FastAPI, and Node.js.",
+  bio: "I am a Software Engineer and 2026 B.Tech IT graduate from NIT Srinagar, specializing in Backend, Cloud, and AI. I build scalable REST APIs, secure cloud-native systems, and production-ready AI agents using Python, TypeScript, FastAPI, and Node.js.",
   about: {
     lead: "I work across the backend and cloud to build fast, scalable, and secure architectures.",
     p2: "I have experience working with Node.js, FastAPI, PostgreSQL, MongoDB, Docker, and AWS, shipping security-first Corrective RAG systems, autonomous PR reviewers, and AI-driven routing engines.",
@@ -27,13 +27,12 @@ export const PROFILE = {
     ],
   },
   email: "vardan2701@gmail.com",
-  location: "Marathahalli, Bangalore",
+  location: "New Delhi, India",
   resume: "/Vardan_Pal_Resume.pdf",
   siteUrl: `${SITE_URL}/`,
   socials: {
     github: "https://github.com/vardxn",
     linkedin: "https://www.linkedin.com/in/vardxn",
-    medium: "https://github.com/vardxn",
   },
 };
 
@@ -48,9 +47,9 @@ export type Job = {
 
 export const EXPERIENCE: Job[] = [
   {
-    company: "Noventiq (Umbrella Infotech)",
+    company: "Noventiq (Umbrella Infocare)",
     title: "Software Engineering Intern – Cloud Native Applications",
-    range: "Nov 2024 — Feb 2025",
+    range: "Dec 2024 — Feb 2025",
     location: "Noida, India",
     blurb:
       "Optimized MongoDB queries, refactored RESTful APIs, and containerized Node.js environments.",
@@ -135,6 +134,20 @@ export const PROJECTS: Project[] = [
     colorA: "#0069ff",
     colorB: "#4cc9f0",
     link: "https://github.com/Vardxn/LogiPulse",
+    linkLabel: "View on GitHub",
+    featured: true,
+  },
+  {
+    id: "pure-tv",
+    title: "Pure TV",
+    meta: "Oct 2026 – Present · Ad-Free Android TV Home Screen",
+    tagline: "Apple TV–style launcher for Android TV & Google TV",
+    description:
+      "Built an open-source, ad-free home screen for Android TV and Google TV with weather, instant app switching, a dock editor, and a glass screensaver. Ships as signed releases via GitHub Actions, with a one-command installer that debloats the TV and can roll back every change.",
+    tags: ["Android TV", "Java", "Python", "ADB", "GitHub Actions"],
+    colorA: "#34c759",
+    colorB: "#0a84ff",
+    link: "https://github.com/Vardxn/pure-tv",
     linkLabel: "View on GitHub",
     featured: true,
   },
